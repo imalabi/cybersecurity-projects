@@ -1,0 +1,26 @@
+GroupName,Description,OwnerAlias
+SG-Executive-All,All Executive staff and contractors,wanjiru.kamau
+SG-Finance-All,All Finance staff and contractors,daniel.mwangi
+SG-HR-All,All HR staff and contractors,grace.achieng
+SG-IT-All,All IT staff and contractors,brian.kiprop
+SG-Operations-All,All Operations staff and contractors,samuel.njoroge
+SG-Sales-All,All Sales staff and contractors,faith.wambui
+SG-Procurement-All,All Procurement staff and contractors,hassan.abdi
+SG-Legal-All,All Legal and Compliance staff and contractors,amina.yusuf
+SG-CustomerService-All,All Customer Service staff and contractors,joseph.ouma
+SG-APP-Payroll-Reader,Sage Payroll read access,grace.achieng
+SG-APP-Payroll-Admin,Sage Payroll administrators,grace.achieng
+SG-APP-BC-Reader,Business Central read access,daniel.mwangi
+SG-APP-BC-Creator,Business Central: create payments and purchase orders,daniel.mwangi
+SG-APP-BC-Approver,Business Central: approve payments and purchase orders,daniel.mwangi
+SG-APP-BC-Admin,Business Central administrators,daniel.mwangi
+SG-APP-Fleet-Reader,Fleet tracking portal read access,samuel.njoroge
+SG-APP-Fleet-Admin,Fleet tracking portal administrators,
+SG-APP-Salesforce-User,Salesforce standard users,faith.wambui
+SG-APP-Salesforce-Reader,Salesforce read-only access,faith.wambui
+SG-APP-Salesforce-Admin,Salesforce administrators,faith.wambui
+SG-APP-Freshservice-Requester,Freshservice requesters,brian.kiprop
+SG-APP-Freshservice-Agent,Freshservice service desk agents,brian.kiprop
+SG-APP-Azure-Reader,Azure portal read access,brian.kiprop
+SG-APP-AuditLibrary-Reader,Audit evidence library read access,amina.yusuf
+SG-SP-Finance-Members,Finance SharePoint site members,daniel.mwangi
